@@ -1,6 +1,6 @@
 # 📊 GitHub statistics · Sait GÜZEL
 
-[← Back to profile](README.md) · Last update: **19 Dec 2026** · Data: public GitHub API and contribution calendar
+[← Back to profile](README.md) · Last update: **20 Dec 2026** · Data: public GitHub API and contribution calendar
 
 <img src="assets/cards/overview.svg" alt="GitHub overview" height="195"> <img src="assets/cards/languages.svg" alt="Languages" height="195">
 
@@ -14,7 +14,7 @@
 |---|---|
 | Total contributions | **808** |
 | Active days | 74 |
-| Current streak | 3 days |
+| Current streak | 0 days |
 | Longest streak | 8 days |
 | Best day | 40 contributions on 10 December 2026 |
 | Public repositories (own, non-fork) | 23 |
