@@ -1,6 +1,6 @@
 # 📊 GitHub statistics · Sait GÜZEL
 
-[← Back to profile](README.md) · Last update: **31 Dec 2026** · Data: public GitHub API and contribution calendar
+[← Back to profile](README.md) · Last update: **01 Jan 2027** · Data: public GitHub API and contribution calendar
 
 <img src="assets/cards/overview.svg" alt="GitHub overview" height="195"> <img src="assets/cards/languages.svg" alt="Languages" height="195">
 
@@ -30,6 +30,7 @@
 
 | Month | Contributions |
 |---|---|
+| January 2027 | 0 |
 | December 2026 | 415 |
 | November 2026 | 293 |
 | October 2026 | 111 |
@@ -41,7 +42,6 @@
 | April 2026 | 0 |
 | March 2026 | 0 |
 | February 2026 | 0 |
-| January 2026 | 1 |
 
 </details>
 
